@@ -52,3 +52,4 @@ Grevidy is currently in **pilot**, without a paid code-signing certificate yet, 
 This repo doesn't track bugs or feature requests — those live with the app itself. If something's
 wrong, reach out through [grevidy.com](https://grevidy.com).
 - 2026-11-13: Grevidy 1.0.0
+- 2026-12-03: Grevidy 1.1.0
