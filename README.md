@@ -62,3 +62,4 @@ wrong, reach out through [grevidy.com](https://grevidy.com).
 - 2026-12-29: Grevidy 1.3.4
 - 2026-12-30: Grevidy 1.3.5
 - 2026-12-30: Grevidy 1.3.6
+- 2026-12-30: Grevidy 1.3.7
